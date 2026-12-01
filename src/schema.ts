@@ -144,9 +144,9 @@ export const ConfigOptions = z.strictObject({
     waitList.every(
       (item) =>
         !(Temporal.Duration.compare(
-              warmupDelay,
-              item.startupGracePeriod,
-            ) > 0
+          warmupDelay,
+          item.startupGracePeriod,
+        ) > 0
           && Temporal.Duration.compare(item.startupGracePeriod, defaultGrace) !== 0),
     ),
   {
