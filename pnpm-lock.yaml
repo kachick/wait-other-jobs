@@ -40,8 +40,8 @@ importers:
         version: 4.6.6
     devDependencies:
       '@tsconfig/bases':
-        specifier: ^1.0.30
-        version: 1.0.30
+        specifier: ^1.0.31
+        version: 1.0.31
       '@types/node':
         specifier: ^24.19.5
         version: 24.19.5
@@ -279,8 +279,8 @@ packages:
   '@octokit/types@18.0.0':
     resolution: {integrity: sha512-l6bAF43PNxkJp6g+W4PjoUSSkxHomXw2nOum5CTftJz1NlV3vu93NImgOYtLf6CbBUb5j+fiuzW0PPQ5JTSvZA==}
 
-  '@tsconfig/bases@1.0.30':
-    resolution: {integrity: sha512-YsQOdAPkOhFnKVYMmM2MhBqIdUnQ/mKoS0rln32j0SmPg/tF+fFBdzqVR5yEJHhbQJ0A2ux6m6tFCaucAGmMFQ==}
+  '@tsconfig/bases@1.0.31':
+    resolution: {integrity: sha512-0RSRB5q/WwVggSdYLt+tL4/JwTb+kZaDAm1ET3VDV70iWXSTiatc171LPE+bdarpq1X7yUhj2yL3HAH4Tm483g==}
 
   '@types/node@24.19.5':
     resolution: {integrity: sha512-ec/rFZqAUZi/EC7ULlCz+5PA1LhVyJRuKosNWxIwxqmTBl2s3HrNfHePxJboPKzzjPl4POoSp1b0bSyrjz2sRQ==}
@@ -520,7 +520,7 @@ snapshots:
     dependencies:
       '@octokit/openapi-types': 29.0.1
 
-  '@tsconfig/bases@1.0.30': {}
+  '@tsconfig/bases@1.0.31': {}
 
   '@types/node@24.19.5':
     dependencies:
