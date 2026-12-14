@@ -42,6 +42,11 @@ jobs:
       matrix:
         runner: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && fromJSON('["ubuntu-26.04", "ubuntu-26.04-arm", "ubuntu-slim", "macos-26", "windows-2025-vs2026"]') || fromJSON('["ubuntu-slim"]') }}
         warmup-delay: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && fromJSON('["PT3S", "PT7S"]') || fromJSON('["PT3S"]') }}
+        exclude:
+          # Run only one macos-26 job to lower queue timeout risk (2026-12).
+          # Hosted macOS arm64 runners often hit capacity limits and cancel after 15m.
+          - runner: macos-26
+            warmup-delay: 'PT7S'
     runs-on: ${{ matrix.runner }}
     if: ${{ github.event_name != 'pull_request' || github.event.pull_request.user.type != 'Bot' }}
     # name: # By default, GitHub sets with `github.job` and the matrix values
