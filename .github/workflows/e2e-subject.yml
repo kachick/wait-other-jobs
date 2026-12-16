@@ -4,14 +4,16 @@ on:
   push:
     branches: [main]
     paths:
-      - '.github/workflows/e2e-subject.yml'
       - '.github/workflows/e2e-deadlock-hazard.yml'
+      - '.github/workflows/e2e-observer.yml'
+      - '.github/workflows/e2e-subject.yml'
       - 'action.yml'
       - 'dist/**'
   pull_request:
     paths:
-      - '.github/workflows/e2e-subject.yml'
       - '.github/workflows/e2e-deadlock-hazard.yml'
+      - '.github/workflows/e2e-observer.yml'
+      - '.github/workflows/e2e-subject.yml'
       - 'action.yml'
       - 'dist/**'
   workflow_dispatch:
