@@ -85,6 +85,9 @@ jobs:
                 "workflowFile": "GH-761-matrix.yml"
               },
               {
+                "workflowFile": "e2e-multi-os.yml"
+              },
+              {
                 "workflowFile": "e2e-subject.yml"
               }
             ]
@@ -161,6 +164,9 @@ jobs:
               },
               {
                 "workflowFile": "GH-761-matrix.yml"
+              },
+              {
+                "workflowFile": "e2e-multi-os.yml"
               }
             ]
   equal_intervals:
@@ -187,6 +193,9 @@ jobs:
               },
               {
                 "workflowFile": "GH-761-matrix.yml"
+              },
+              {
+                "workflowFile": "e2e-multi-os.yml"
               }
             ]
   wait-list:
@@ -313,5 +322,8 @@ jobs:
               },
               {
                 "workflowFile": "GH-761-matrix.yml"
+              },
+              {
+                "workflowFile": "e2e-multi-os.yml"
               }
             ]
