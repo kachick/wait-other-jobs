@@ -222,7 +222,8 @@ If you're not using `wait-list`, you need to handle this pattern with `warmup-de
 
 ## Alternative candidates
 
-[gh](https://github.com/cli/cli) commands, such as `gh pr checks` and `gh run watch`, should be useful if your requirements are simple.
+[gh](https://github.com/cli/cli) commands, such as `gh pr checks` and `gh run watch`, should be useful if your requirements are simple.\
+For waiting on pull request events on `github.com` outside Actions, [`gh event listen`](https://cli.github.com/manual/gh_event_listen) (preview) avoids polling. It is limited to pull requests on `github.com` and does not cover job filtering, non-PR triggers, GitHub Enterprise, or replaying missed events.
 
 ## Limitations
 
