@@ -1,12 +1,17 @@
 {
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
+    ghadiag = {
+      url = "github:kachick/ghadiag";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
     {
       self,
       nixpkgs,
+      ghadiag,
     }:
     let
       forAllSystems = nixpkgs.lib.genAttrs nixpkgs.lib.systems.flakeExposed;
@@ -34,9 +39,8 @@
               NIX_PATH = "nixpkgs=${nixpkgs.outPath}";
             };
 
-            buildInputs = (
-              with pkgs;
-              [
+            buildInputs =
+              (with pkgs; [
                 # For Nix environments
                 # https://github.com/NixOS/nix/issues/730#issuecomment-162323824
                 bashInteractive
@@ -62,8 +66,10 @@
                 jq
                 yq-go
                 betterleaks
-              ]
-            );
+              ])
+              ++ [
+                ghadiag.packages.${system}.default
+              ];
           };
         }
       );

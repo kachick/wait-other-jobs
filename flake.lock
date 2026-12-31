@@ -1,5 +1,25 @@
 {
   "nodes": {
+    "ghadiag": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798744097,
+        "narHash": "sha256-MTLiEbcAjjtVUgsxkLOATW3OY2qv9YKTud1yJGhceBY=",
+        "owner": "kachick",
+        "repo": "ghadiag",
+        "rev": "56aa474bbd1c53998deb0bebaab18bdef7608efa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kachick",
+        "repo": "ghadiag",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1798613536,
@@ -15,6 +35,7 @@
     },
     "root": {
       "inputs": {
+        "ghadiag": "ghadiag",
         "nixpkgs": "nixpkgs"
       }
     }

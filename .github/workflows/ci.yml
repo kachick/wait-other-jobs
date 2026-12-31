@@ -57,6 +57,8 @@ jobs:
         run: |
           pnpm run setup
       - name: Test, build, lint
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           pnpm run all
       - name: Make sure there is no diff after build
