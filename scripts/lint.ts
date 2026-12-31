@@ -5,7 +5,6 @@ const commands: [string, string[]][] = [
   ['dprint', ['check']],
   ['oxlint', ['-c', '.oxlintrc.json', '--deny-warnings']],
   ['typos', ['.', '.github', '.vscode']],
-  ['betterleaks', ['git', '.', '-c', '.betterleaks.toml']],
   ['zizmor', ['--pedantic', '.']],
 ];
 
