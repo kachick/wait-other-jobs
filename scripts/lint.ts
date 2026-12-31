@@ -6,6 +6,7 @@ const commands: [string, string[]][] = [
   ['oxlint', ['-c', '.oxlintrc.json', '--deny-warnings']],
   ['typos', ['.', '.github', '.vscode']],
   ['zizmor', ['--pedantic', '.']],
+  ['gh-actions-lock', ['--verify']],
   ['ghadiag', []],
 ];
 

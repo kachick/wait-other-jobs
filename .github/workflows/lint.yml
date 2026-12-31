@@ -22,9 +22,9 @@ jobs:
     timeout-minutes: 15
     runs-on: ubuntu-slim
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: dprint/check@55ff67cb6b7a470bc648d6f898a8ab820d1bff05 # v2.8
+      - uses: dprint/check@v2.8
         with:
           dprint-version: '0.60.1' # selfup { "extract": "\\d[^']+", "replacer": ["dprint", "--version"], "nth": 2 }
