@@ -3,11 +3,16 @@ on:
   schedule:
     # Every Monday 10:17 JST
     # https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#schedule
-    - cron: '17 1 * * 1'
+    - cron: '17 10 * * 1'
+      timezone: 'Asia/Tokyo'
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   bump:
